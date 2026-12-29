@@ -80,9 +80,4 @@ Set this in your local `appsettings.json`:
 - Do not commit `appsettings.json`, passwords, keys or scripts containing user data.
 - Never use real patient data for development or testing.
 
-## Not yet in the schema
 
-- Outcome, outcome path, abort reason and event type
-- External Auth ID
-- Prescriber state license ID
-- The insurance used on each EOC (`Eoc.InsuranceId`)
