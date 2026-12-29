@@ -73,6 +73,7 @@ CREATE TABLE dbo.Insurance (
     EligibilityStatus NVARCHAR(50), EligibilityStartDate DATE, EligibilityEndDate DATE,
     Source NVARCHAR(255), CmsNumber NVARCHAR(30), MmisNumber NVARCHAR(30),
     FormularyCoverageCode NVARCHAR(30), CmsContactNumber NVARCHAR(30), MbiHicn NVARCHAR(100),
+    IsPrimaryCardholder BIT NULL, GroupType NVARCHAR(100) NULL,
     CONSTRAINT FK_Insurance_Patient FOREIGN KEY (MemberId) REFERENCES dbo.Patient(MemberId)
 );
 
